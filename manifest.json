@@ -54,5 +54,21 @@
   },
   "third_party_notices": "THIRD-PARTY-NOTICES.md",
   "license_own": "MIT (仅脚本与文档)",
-  "checksums": "SHA256SUMS.txt"
+  "checksums": "SHA256SUMS.txt",
+  "release_assets": [
+    {
+      "file": "archive-offline-kit-v1.0.0.zip",
+      "bytes": 61456966,
+      "sha256": "9be34db5a6ad51b1e8daffe718f601c2f7f14bd29b0cb45bcb99f99973651dcd",
+      "note": "脚本 + 两个上游文件；解压后 sh install.sh"
+    },
+    {
+      "file": "7z2606-linux-x64.tar.xz",
+      "note": "单独取 7z，tar -xJf 可解"
+    },
+    {
+      "file": "cpython-3.12.16+20261210-x86_64-unknown-linux-gnu-install_only.tar.gz",
+      "note": "单独取 Python，tar -xzf 可解；下载 URL 里 + 需写成 %2B"
+    }
+  ]
 }
