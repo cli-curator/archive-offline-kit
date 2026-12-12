@@ -2,6 +2,8 @@
 
 **English** · [中文](README.md)
 
+![Install runs the 8-check self-test automatically (real output)](docs/demo.png)
+
 > ## ⚠️ Nothing here is written by us
 >
 > This is not a "project". It is the result of **collecting, verifying and packaging**.
