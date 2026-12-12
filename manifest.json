@@ -1,7 +1,7 @@
 {
   "name": "archive-offline-kit",
   "version": "1.0.0",
-  "release": "https://github.com/haogepan1-netizen/archive-offline-kit/releases/tag/v1.0.0",
+  "release": "https://github.com/cli-curator/archive-offline-kit/releases/tag/v1.0.0",
   "summary": "7-Zip 26.06 + CPython 3.12.16 for x86_64 Linux, for boxes with no unzip and no python3",
   "disclaimer": "本仓库不包含任何自研软件。全部二进制由上游原样再分发，SHA256 已与上游官方发布逐字节核对。原创部分仅 install.sh / test_toolchain.py / 文档。",
   "not_our_software": true,

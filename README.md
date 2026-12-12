@@ -62,7 +62,7 @@ distroless 镜像、精简容器、刚装完的最小系统，都是这个状态
 
 ```bash
 # 拿包
-curl -LO https://github.com/haogepan1-netizen/archive-offline-kit/releases/latest/download/archive-offline-kit-v1.0.0.zip
+curl -LO https://github.com/cli-curator/archive-offline-kit/releases/latest/download/archive-offline-kit-v1.0.0.zip
 unzip -q archive-offline-kit-v1.0.0.zip && cd archive-offline-kit
 
 # 装（默认 /opt/archive-kit，命令进 /usr/local/bin）
