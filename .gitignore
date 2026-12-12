@@ -1,0 +1,9 @@
+# 二进制不进 git，只走 Releases
+upstream/*.tar.xz
+upstream/*.tar.gz
+upstream/*.zip
+*.zip
+
+__pycache__/
+*.pyc
+.DS_Store

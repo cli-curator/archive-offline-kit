@@ -1,0 +1,58 @@
+{
+  "name": "archive-offline-kit",
+  "version": "1.0.0",
+  "release": "https://github.com/haogepan1-netizen/archive-offline-kit/releases/tag/v1.0.0",
+  "summary": "7-Zip 26.06 + CPython 3.12.16 for x86_64 Linux, for boxes with no unzip and no python3",
+  "disclaimer": "本仓库不包含任何自研软件。全部二进制由上游原样再分发，SHA256 已与上游官方发布逐字节核对。原创部分仅 install.sh / test_toolchain.py / 文档。",
+  "not_our_software": true,
+  "entry_script": "install.sh",
+  "self_test": "test_toolchain.py",
+  "platform": {
+    "os": "linux",
+    "arch": "x86_64",
+    "glibc_min": "2.16 for 7zz, 2.17 for python; 7zzs is static (no deps)",
+    "not_supported": [
+      "android",
+      "termux",
+      "arm64",
+      "macos",
+      "windows"
+    ],
+    "partial": "alpine/musl: 7zzs 可用，CPython(glibc 构建) 不可用"
+  },
+  "upstream_files": [
+    {
+      "file": "7z2606-linux-x64.tar.xz",
+      "bytes": 1575552,
+      "sha256": "2b539cf067b2ad48e1baa5093dbaa8818b73542d1222a0ffde9dc5f2922ea62e",
+      "name": "7-Zip",
+      "version": "26.06",
+      "release_date": "2026-11-06",
+      "author": "Igor Pavlov",
+      "license": "LGPL-2.1-or-later (部分代码含 unRAR 限制, 部分 BSD-3-Clause)",
+      "upstream": "https://github.com/ip7z/7zip/releases/tag/26.06",
+      "homepage": "https://www.7-zip.org/download.html"
+    },
+    {
+      "file": "cpython-3.12.16+20261210-x86_64-unknown-linux-gnu-install_only.tar.gz",
+      "bytes": 59853981,
+      "sha256": "d9f2542139c783f5a26c42fec82b6a3cb0b1a3bef3b3863e3db9e7d67b650122",
+      "name": "CPython",
+      "version": "3.12.16",
+      "build": "20261210",
+      "author": "Python Software Foundation",
+      "license": "PSF-2.0",
+      "upstream": "https://github.com/astral-sh/python-build-standalone/releases/tag/20261210",
+      "homepage": "https://www.python.org/",
+      "note": "Linux x86_64 构建来自 astral-sh/python-build-standalone (MPL-2.0)"
+    }
+  ],
+  "commands": {
+    "7z": "<prefix>/7z/7zz (动态, glibc>=2.16)",
+    "7zzs": "<prefix>/7z/7zzs (静态, 零依赖)",
+    "python3.12": "<prefix>/python/python/bin/python3.12"
+  },
+  "third_party_notices": "THIRD-PARTY-NOTICES.md",
+  "license_own": "MIT (仅脚本与文档)",
+  "checksums": "SHA256SUMS.txt"
+}

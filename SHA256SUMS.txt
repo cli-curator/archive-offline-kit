@@ -1,0 +1,2 @@
+2b539cf067b2ad48e1baa5093dbaa8818b73542d1222a0ffde9dc5f2922ea62e  7z2606-linux-x64.tar.xz
+d9f2542139c783f5a26c42fec82b6a3cb0b1a3bef3b3863e3db9e7d67b650122  cpython-3.12.16+20261210-x86_64-unknown-linux-gnu-install_only.tar.gz
